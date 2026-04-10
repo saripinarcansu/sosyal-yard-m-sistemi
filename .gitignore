@@ -1,0 +1,13 @@
+# Derleme çıktıları (Gereksizler)
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio dosyaları
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Veritabanı (Eğer içinde özel vatandaş verisi varsa yükleme, 
+# ama boş bir taslaksa kalabilir. Şimdilik yedeğini almanı öneririm.)
+# Data.mdb
